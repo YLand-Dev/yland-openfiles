@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="889" viewBox="0 0 1100 889" role="img" aria-labelledby="title desc">
+  <title id="title">How a payment becomes an on-chain record</title>
+  <desc id="desc">A payment ends either as a full refund or as confirmed revenue; confirmed revenue is credited to the merchant on-chain in YDA. Each item is published and can be checked by on-chain reconciliation and self-check by the parties involved.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#56677c"/></marker>
+    <marker id="purple-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7456ac"/></marker>
+    <marker id="amber-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45309"/></marker>
+  </defs>
+  <style>
+    svg {font-family:'Lato','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;background:#fff}
+    .title {fill:#142235;font-size:34px;font-weight:700}
+    .subtitle {fill:#526277;font-size:16px}
+    .section {fill:#142235;font-size:24px;font-weight:700}
+    .head {fill:#182a40;font-size:21px;font-weight:700}
+    .body {fill:#33465b;font-size:16.5px}
+    .small {fill:#526277;font-size:15px}
+    .label {fill:#526277;font-size:15px;font-weight:700;letter-spacing:1px}
+    .number {fill:#fff;font-size:18px;font-weight:700}
+    .tag {fill:#9a5b0b;font-size:13px;font-weight:700}
+    .tagbg {fill:#fff1d6;stroke:#f2c46d;stroke-width:1}
+    .blue {fill:#edf5ff;stroke:#b7d5fb;stroke-width:2}
+    .teal {fill:#ecfbf8;stroke:#a9e4d9;stroke-width:2}
+    .amber {fill:#fff7e9;stroke:#f2d69a;stroke-width:2}
+    .violet {fill:#f6f1ff;stroke:#d6c4f5;stroke-width:2}
+    .grey {fill:#f4f6f8;stroke:#cfd8e2;stroke-width:2}
+    .white {fill:#fff;stroke:#d9e4ef;stroke-width:1.5}
+    .rule {stroke:#dce5ef;stroke-width:1.5}
+    .arrow {stroke:#56677c;stroke-width:2.6;fill:none;marker-end:url(#arrow)}
+    .loop {stroke:#7456ac;stroke-width:2.5;fill:none;marker-end:url(#purple-arrow)}
+    .fail {stroke:#b45309;stroke-width:2.4;stroke-dasharray:8 6;fill:none;marker-end:url(#amber-arrow)}
+  </style>
+  <rect width="1100" height="889" fill="#fff"/>
+  <text x="55" y="58" class="title">How a payment becomes an on-chain record</text>
+  <text x="55" y="87" class="subtitle">From payment to on-chain credit</text>
+  <line x1="55" y1="108" x2="1045" y2="108" class="rule"/>
+  <rect x="55" y="140" width="990" height="137" rx="18" class="blue"/>
+  <circle cx="86" cy="171" r="17" fill="#2d68b2"/><text x="86" y="177" class="number" text-anchor="middle">1</text>
+  <text x="115" y="179" class="head">User pays</text>
+  <text x="80" y="217" class="body">Pays on YSTORE&#x27;s payment screen; the merchant never touches a wallet or private key. Can be refunded to the original</text>
+  <text x="80" y="244" class="body">method during the refund period.</text>
+  <path d="M550 281 V303 H295 V339" class="arrow"/>
+  <path d="M550 303 H805 V339" class="arrow"/>
+  <text x="550" y="329" class="small" text-anchor="middle">Each payment has exactly one outcome</text>
+  <rect x="55" y="345" width="480" height="164" rx="18" class="amber"/>
+  <circle cx="86" cy="376" r="17" fill="#ae7323"/><text x="86" y="382" class="number" text-anchor="middle">2a</text>
+  <text x="115" y="384" class="head">Full refund</text>
+  <text x="80" y="422" class="body">Not confirmed as revenue; counted in the number of</text>
+  <text x="80" y="449" class="body">orders.</text>
+  <text x="80" y="476" class="small">App, amount and refund time are published item by item.</text>
+  <rect x="565" y="345" width="480" height="164" rx="18" class="teal"/>
+  <circle cx="596" cy="376" r="17" fill="#1f8a78"/><text x="596" y="382" class="number" text-anchor="middle">2b</text>
+  <text x="625" y="384" class="head">Confirmed revenue (per item)</text>
+  <text x="590" y="422" class="body">Refund period over, reconciliation shows no anomaly.</text>
+  <text x="590" y="449" class="small">App, amount and confirmation time are published item by</text>
+  <text x="590" y="476" class="small">item; payer, order number and item purchased are not.</text>
+  <path d="M805 513 V545" class="arrow"/>
+  <rect x="565" y="551" width="480" height="234" rx="18" class="teal"/>
+  <circle cx="596" cy="582" r="17" fill="#1f8a78"/><text x="596" y="588" class="number" text-anchor="middle">3</text>
+  <text x="625" y="590" class="head">On-chain credit</text>
+  <text x="590" y="628" class="body">Confirmed revenue is credited to the merchant in YDA</text>
+  <text x="590" y="655" class="body">as an on-chain transaction, executed under public</text>
+  <text x="590" y="682" class="body">rules.</text>
+  <rect x="55" y="551" width="480" height="234" rx="12" class="white"/>
+  <text x="78" y="586" class="label">PUBLISHED PER ITEM, CHECKABLE</text>
+  <text x="78" y="621" class="body">1 Published per item: anyone can recompute each app&#x27;s</text>
+  <text x="78" y="648" class="body">daily and monthly revenue</text>
+  <text x="78" y="675" class="body">2 On-chain reconciliation: YDA credited each day = sum</text>
+  <text x="78" y="702" class="body">of the per-item details</text>
+  <text x="78" y="729" class="body">3 Self-check: the payer can check that their own</text>
+  <text x="78" y="756" class="body">payment was counted</text>
+  <path d="M561 668 H539" class="fail"/>
+  <text x="55" y="815" class="small">Data is attributed to the time the outcome occurs. Paying users are deduplicated per &quot;YSTORE account × app&quot; and only accounts with</text>
+  <text x="55" y="842" class="small">confirmed revenue count.</text>
+</svg>

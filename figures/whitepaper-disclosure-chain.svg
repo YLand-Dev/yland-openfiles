@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="428" viewBox="0 0 1100 428" role="img" aria-labelledby="title desc">
+  <title id="title">Business data from creation to display</title>
+  <desc id="desc">Real business, internal collection, manual summary and declaration, platform display; outsiders see only the last step and cannot check the first three themselves.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#56677c"/></marker>
+    <marker id="purple-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7456ac"/></marker>
+    <marker id="amber-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45309"/></marker>
+  </defs>
+  <style>
+    svg {font-family:'Lato','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;background:#fff}
+    .title {fill:#142235;font-size:34px;font-weight:700}
+    .subtitle {fill:#526277;font-size:16px}
+    .section {fill:#142235;font-size:24px;font-weight:700}
+    .head {fill:#182a40;font-size:21px;font-weight:700}
+    .body {fill:#33465b;font-size:16.5px}
+    .small {fill:#526277;font-size:15px}
+    .label {fill:#526277;font-size:15px;font-weight:700;letter-spacing:1px}
+    .number {fill:#fff;font-size:18px;font-weight:700}
+    .tag {fill:#9a5b0b;font-size:13px;font-weight:700}
+    .tagbg {fill:#fff1d6;stroke:#f2c46d;stroke-width:1}
+    .blue {fill:#edf5ff;stroke:#b7d5fb;stroke-width:2}
+    .teal {fill:#ecfbf8;stroke:#a9e4d9;stroke-width:2}
+    .amber {fill:#fff7e9;stroke:#f2d69a;stroke-width:2}
+    .violet {fill:#f6f1ff;stroke:#d6c4f5;stroke-width:2}
+    .grey {fill:#f4f6f8;stroke:#cfd8e2;stroke-width:2}
+    .white {fill:#fff;stroke:#d9e4ef;stroke-width:1.5}
+    .rule {stroke:#dce5ef;stroke-width:1.5}
+    .arrow {stroke:#56677c;stroke-width:2.6;fill:none;marker-end:url(#arrow)}
+    .loop {stroke:#7456ac;stroke-width:2.5;fill:none;marker-end:url(#purple-arrow)}
+    .fail {stroke:#b45309;stroke-width:2.4;stroke-dasharray:8 6;fill:none;marker-end:url(#amber-arrow)}
+  </style>
+  <rect width="1100" height="428" fill="#fff"/>
+  <text x="55" y="58" class="title">Business data from creation to display</text>
+  <text x="55" y="87" class="subtitle">A business report today usually passes through four steps</text>
+  <line x1="55" y1="108" x2="1045" y2="108" class="rule"/>
+  <rect x="55" y="140" width="214" height="164" rx="18" class="grey"/>
+  <circle cx="86" cy="171" r="17" fill="#64748b"/><text x="86" y="177" class="number" text-anchor="middle">1</text>
+  <text x="115" y="179" class="head">Business</text>
+  <text x="80" y="217" class="body">Real payments,</text>
+  <text x="80" y="244" class="body">refunds and logins</text>
+  <text x="80" y="271" class="body">happen.</text>
+  <path d="M275 222 H307" class="arrow"/>
+  <rect x="313" y="140" width="214" height="164" rx="18" class="grey"/>
+  <circle cx="344" cy="171" r="17" fill="#64748b"/><text x="344" y="177" class="number" text-anchor="middle">2</text>
+  <text x="373" y="179" class="head">Collection</text>
+  <text x="338" y="217" class="body">The merchant&#x27;s or</text>
+  <text x="338" y="244" class="body">platform&#x27;s internal</text>
+  <text x="338" y="271" class="body">systems collect it.</text>
+  <path d="M533 222 H565" class="arrow"/>
+  <rect x="571" y="140" width="214" height="164" rx="18" class="grey"/>
+  <circle cx="602" cy="171" r="17" fill="#64748b"/><text x="602" y="177" class="number" text-anchor="middle">3</text>
+  <text x="631" y="179" class="head">Summary</text>
+  <text x="596" y="217" class="body">People compile it</text>
+  <text x="596" y="244" class="body">into reports and</text>
+  <text x="596" y="271" class="body">declare them.</text>
+  <path d="M791 222 H823" class="arrow"/>
+  <rect x="829" y="140" width="214" height="164" rx="18" class="blue"/>
+  <circle cx="860" cy="171" r="17" fill="#2d68b2"/><text x="860" y="177" class="number" text-anchor="middle">4</text>
+  <text x="889" y="179" class="head">Display</text>
+  <text x="854" y="217" class="body">The platform shows</text>
+  <text x="854" y="244" class="body">it; the only step</text>
+  <text x="854" y="271" class="body">outsiders see.</text>
+  <rect x="55" y="334" width="990" height="54" rx="11" fill="#fff7e9"/>
+  <text x="80" y="367.0" class="body">The first three steps happen out of sight: outsiders cannot check whether the numbers are real, complete and unaltered.</text>
+</svg>

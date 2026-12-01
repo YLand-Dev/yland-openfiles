@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1539" viewBox="0 0 1100 1539" role="img" aria-labelledby="title desc">
+  <title id="title">How each period is sealed, stored and anchored</title>
+  <desc id="desc">Records are appended as soon as they arrive; each period is sealed by the clock, each data tree produces a commitment record appended to the log tree; the period&#x27;s new data is first stored permanently on Arweave and read back to check, then the log tree state is anchored on-chain; once final on-chain, the page shows it as anchored; anyone can verify from Arweave and the public blockchain.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#56677c"/></marker>
+    <marker id="purple-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7456ac"/></marker>
+    <marker id="amber-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45309"/></marker>
+  </defs>
+  <style>
+    svg {font-family:'Lato','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;background:#fff}
+    .title {fill:#142235;font-size:34px;font-weight:700}
+    .subtitle {fill:#526277;font-size:16px}
+    .section {fill:#142235;font-size:24px;font-weight:700}
+    .head {fill:#182a40;font-size:21px;font-weight:700}
+    .body {fill:#33465b;font-size:16.5px}
+    .small {fill:#526277;font-size:15px}
+    .label {fill:#526277;font-size:15px;font-weight:700;letter-spacing:1px}
+    .number {fill:#fff;font-size:18px;font-weight:700}
+    .tag {fill:#9a5b0b;font-size:13px;font-weight:700}
+    .tagbg {fill:#fff1d6;stroke:#f2c46d;stroke-width:1}
+    .blue {fill:#edf5ff;stroke:#b7d5fb;stroke-width:2}
+    .teal {fill:#ecfbf8;stroke:#a9e4d9;stroke-width:2}
+    .amber {fill:#fff7e9;stroke:#f2d69a;stroke-width:2}
+    .violet {fill:#f6f1ff;stroke:#d6c4f5;stroke-width:2}
+    .grey {fill:#f4f6f8;stroke:#cfd8e2;stroke-width:2}
+    .white {fill:#fff;stroke:#d9e4ef;stroke-width:1.5}
+    .rule {stroke:#dce5ef;stroke-width:1.5}
+    .arrow {stroke:#56677c;stroke-width:2.6;fill:none;marker-end:url(#arrow)}
+    .loop {stroke:#7456ac;stroke-width:2.5;fill:none;marker-end:url(#purple-arrow)}
+    .fail {stroke:#b45309;stroke-width:2.4;stroke-dasharray:8 6;fill:none;marker-end:url(#amber-arrow)}
+  </style>
+  <rect width="1100" height="1539" fill="#fff"/>
+  <text x="55" y="58" class="title">How each period is sealed, stored and anchored</text>
+  <text x="55" y="87" class="subtitle">Record on receipt → seal each period → store on Arweave first, then write on-chain → public verification</text>
+  <line x1="55" y1="108" x2="1045" y2="108" class="rule"/>
+  <rect x="55" y="140" width="990" height="164" rx="18" class="blue"/>
+  <circle cx="86" cy="171" r="17" fill="#2d68b2"/><text x="86" y="177" class="number" text-anchor="middle">1</text>
+  <text x="115" y="179" class="head">Record on receipt</text>
+  <text x="1017" y="178" class="small" text-anchor="end">Page status: pending</text>
+  <text x="80" y="217" class="body">Confirmed revenue, full refunds, registrations, activity, downloads and other records are appended as soon as they occur;</text>
+  <text x="80" y="244" class="body">append only, never changed.</text>
+  <text x="80" y="271" class="small">Recorded is not sealed: at this point the record is not yet in any tree.</text>
+  <path d="M550 308 V340" class="arrow"/>
+  <rect x="55" y="346" width="990" height="236" rx="18" class="violet"/>
+  <circle cx="86" cy="377" r="17" fill="#7456ac"/><text x="86" y="383" class="number" text-anchor="middle">2</text>
+  <text x="115" y="385" class="head">Seal each period</text>
+  <text x="1017" y="384" class="small" text-anchor="end">Page status: sealed, awaiting on-chain</text>
+  <text x="80" y="423" class="body">Each period is set by the clock and runs unconditionally when due, even if there is no new data.</text>
+  <line x1="80" y1="440" x2="1020" y2="440" class="rule"/>
+  <text x="80" y="468" class="body">① New records are appended as leaves to their data trees and new roots are computed.</text>
+  <text x="80" y="495" class="body">② Every data tree in use produces a commitment record: root, leaf count, opening and closing cumulative values.</text>
+  <text x="80" y="522" class="body">③ Commitment records are appended to the log tree in per-app segments, giving the period&#x27;s log tree root and size.</text>
+  <text x="80" y="549" class="body">④ Sealed: never recomputed or replaced; errors can only be corrected by appending records in later periods.</text>
+  <path d="M550 586 V618" class="arrow"/>
+  <rect x="55" y="624" width="990" height="218" rx="18" class="amber"/>
+  <circle cx="86" cy="655" r="17" fill="#ae7323"/><text x="86" y="661" class="number" text-anchor="middle">3</text>
+  <text x="115" y="663" class="head">Store permanently on Arweave first</text>
+  <text x="80" y="701" class="body">The period&#x27;s new content goes to Arweave: new leaf manifest, per-item revenue and refund details, commitment records,</text>
+  <text x="80" y="728" class="body">consistency proof.</text>
+  <text x="80" y="755" class="body">Read back from an independent gateway and check hashes to confirm it is persisted, obtaining its storage location.</text>
+  <text x="80" y="782" class="body">Each period&#x27;s data carries the previous period&#x27;s number and storage location, so it can be traced back to the first period.</text>
+  <text x="80" y="809" class="small">No confirmed storage, no anchoring: any period anchored on-chain is guaranteed to be permanently stored.</text>
+  <path d="M550 846 V878" class="arrow"/>
+  <rect x="55" y="884" width="990" height="218" rx="18" class="teal"/>
+  <circle cx="86" cy="915" r="17" fill="#1f8a78"/><text x="86" y="921" class="number" text-anchor="middle">4</text>
+  <text x="115" y="923" class="head">Then anchor on-chain</text>
+  <text x="1017" y="922" class="small" text-anchor="end">Page status: anchored</text>
+  <text x="80" y="961" class="body">One on-chain transaction writes: period number, protocol version, log tree root, size, manifest digest, Arweave storage</text>
+  <text x="80" y="988" class="body">location.</text>
+  <text x="80" y="1015" class="body">The contract only accepts ended periods; a period cannot be changed once written. Once final on-chain, the page shows</text>
+  <text x="80" y="1042" class="body">it as anchored, with links to the transaction and the Arweave data.</text>
+  <text x="80" y="1069" class="small">A delayed period does not block later ones; it is submitted unchanged later, and any missing period is visible on-chain at a glance.</text>
+  <path d="M550 1106 V1128 H295 V1164" class="arrow"/>
+  <path d="M550 1128 H805 V1164" class="arrow"/>
+  <rect x="55" y="1170" width="480" height="245" rx="18" class="grey"/>
+  <circle cx="86" cy="1201" r="17" fill="#64748b"/><text x="86" y="1207" class="number" text-anchor="middle">5</text>
+  <text x="115" y="1209" class="head">Anyone verifies</text>
+  <text x="80" y="1247" class="body">Download the manifest, commitment records and</text>
+  <text x="80" y="1274" class="body">consistency proof from Arweave; read the anchor by</text>
+  <text x="80" y="1301" class="body">period number from a public blockchain node.</text>
+  <text x="80" y="1328" class="body">Check: manifest matches the on-chain digest, roots</text>
+  <text x="80" y="1355" class="body">can be recomputed, sizes match, log is continuous, no</text>
+  <text x="80" y="1382" class="body">period missing.</text>
+  <rect x="565" y="1170" width="480" height="245" rx="18" class="grey"/>
+  <circle cx="596" cy="1201" r="17" fill="#64748b"/><text x="596" y="1207" class="number" text-anchor="middle">6</text>
+  <text x="625" y="1209" class="head">Self-check</text>
+  <text x="590" y="1247" class="body">A paying user computes the leaf from their own salt and</text>
+  <text x="590" y="1274" class="body">the record content, and looks up their payment in the</text>
+  <text x="590" y="1301" class="body">public manifest (§2.7.4).</text>
+  <rect x="55" y="1445" width="990" height="54" rx="11" fill="#eaf2fb"/>
+  <text x="80" y="1478.0" class="body">Verification reads only the public blockchain and Arweave, not YLAND&#x27;s servers; records stay verifiable even if YLAND stops.</text>
+</svg>
